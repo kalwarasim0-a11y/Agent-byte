@@ -1,0 +1,22 @@
+
+You: Check Prof. Pixel's alibi.
+
+[TOOL CALLED] check_alibi
+[TOOL RESULT] {'suspect': 'Prof. Pixel', 'place': 'Lecture Hall B', 'confirmed_from': '12:30', 'confirmed_until': '13:45', 'source': 'Class camera + QR attendance'}
+
+
+Agent Byte: **Prof. Pixel’s alibi**
+
+- **Location:** Lecture Hall B  
+- **Confirmed presence:** 12:30 – 13:45  
+- **Evidence:** Class camera footage + QR‑attendance log  
+
+This confirms that Prof. Pixel was in Lecture Hall B during that time window. If the crime window or travel time calculations later require this alibi, we can use the confirmed times and location.
+
+You: So, is he still a suspect?
+
+Agent Byte: I’m not sure who “he” refers to. Could you let me know which suspect you’re asking about?
+
+You: Who have we ruled out so far?
+
+Agent Byte: I’m not sure which suspects you’re referring to. Could you let me know which individuals or alibis you’d like me to check?

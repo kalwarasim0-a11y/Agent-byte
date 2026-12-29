@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "kind": "hypothesis",
+        "text": "Gardener Gradient may be involved because muddy footprints were found.",
+        "source": "Forensic swab - Clue C2",
+        "confidence": 0.4,
+        "status": "retracted",
+        "retract_reason": "Stronger evidence contradicts the hypothesis. The sprinkler controller confirms watering until 13:28. Garden travel time is 5 minutes, so the earliest arrival is 13:33, after the 13:30 theft window ended.",
+        "timestamp": "2026-11-29T13:26:03.517628+05:00",
+        "retracted_at": "2026-11-29T13:26:03.542438+05:00"
+    },
+    {
+        "id": 2,
+        "kind": "hypothesis",
+        "text": "Gardener Gradient may be connected to the muddy footprints found beside the counter.",
+        "source": "Forensic swab - Clue C2",
+        "confidence": 0.4,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T14:05:25.831767+05:00"
+    }
+]

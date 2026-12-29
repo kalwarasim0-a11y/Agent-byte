@@ -1,0 +1,134 @@
+[
+    {
+        "id": 1,
+        "kind": "hypothesis",
+        "text": "Gardener Gradient may be involved because muddy footprints were found.",
+        "source": "Forensic swab - Clue C2",
+        "confidence": 0.4,
+        "status": "retracted",
+        "retract_reason": "Stronger evidence contradicts the hypothesis. The sprinkler controller confirms watering until 13:28. Garden travel time is 5 minutes, so the earliest arrival is 13:33, after the 13:30 theft window ended.",
+        "timestamp": "2026-11-29T13:26:03.517628+05:00",
+        "retracted_at": "2026-11-29T13:26:03.542438+05:00"
+    },
+    {
+        "id": 2,
+        "kind": "hypothesis",
+        "text": "Gardener Gradient may be connected to the muddy footprints found beside the counter.",
+        "source": "Forensic swab - Clue C2",
+        "confidence": 0.4,
+        "status": "retracted",
+        "retract_reason": "New evidence shows Gardener Gradient was watering the garden until 13:28 (sprinkler controller log) and the travel time from the garden to the cafeteria is 5 minutes. Therefore, the earliest possible arrival at the cafeteria is 13:33, which is after the crime window that ends at 13:30. This contradicts the hypothesis that Gardener Gradient is connected to the muddy footprints found beside the counter.",
+        "timestamp": "2026-11-29T14:05:25.831767+05:00",
+        "retracted_at": "2026-11-29T14:08:52.738454+05:00"
+    },
+    {
+        "id": 3,
+        "kind": "suspect_status",
+        "text": "Prof. Pixel is ruled out as a suspect because earliest possible arrival at cafeteria is 13:55, after the theft window ended at 13:30.",
+        "source": "Prof. Pixel alibi (Class camera + QR attendance), travel time (Lecture Hall B to Cafeteria 10 min), Cafeteria CCTV (13:00-13:30 window)",
+        "confidence": 0.9,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T14:13:41.395762+05:00"
+    },
+    {
+        "id": 4,
+        "kind": "suspect_status",
+        "text": "Chef Tensor is ruled out as a suspect because earliest possible arrival at cafeteria is 13:37, after the theft window ended at 13:30.",
+        "source": "Chef Tensor alibi (Steam-room camera), travel time (Kitchen to Cafeteria 2 min), Cafeteria CCTV (13:00-13:30 window)",
+        "confidence": 0.85,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T14:13:50.271897+05:00"
+    },
+    {
+        "id": 5,
+        "kind": "suspect_status",
+        "text": "Gardener Gradient is ruled out as a suspect because earliest possible arrival at cafeteria is 13:33, after the theft window ended at 13:30.",
+        "source": "Gardener Gradient alibi (Sprinkler controller log), travel time (Garden to Cafeteria 5 min), Cafeteria CCTV (13:0-13:30 window)",
+        "confidence": 0.8,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T14:14:24.948576+05:00"
+    },
+    {
+        "id": 6,
+        "kind": "clue",
+        "text": "Theft occurred between 13:00 and 13:30, as CCTV froze at 13:00 and the tray was missing by 13:30.",
+        "source": "Cafeteria CCTV",
+        "confidence": 0.95,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T14:15:53.603382+05:00"
+    },
+    {
+        "id": 7,
+        "kind": "clue",
+        "text": "A trail of samosa crumbs leads from the counter to the Library Return Desk book-drop slot.",
+        "source": "Photo evidence",
+        "confidence": 0.95,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T15:58:47.807136+05:00"
+    },
+    {
+        "id": 8,
+        "kind": "clue",
+        "text": "CRUMBS LEAD TO A QUIET PLACE",
+        "source": "Decoded note",
+        "confidence": 0.95,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T15:59:15.789202+05:00"
+    },
+    {
+        "id": 9,
+        "kind": "suspect_status",
+        "text": "Librarian Loss is a suspect because earliest possible arrival at cafeteria is 13:18, within the theft window 13:00-13:30.",
+        "source": "Library card-gate exit scan + travel time",
+        "confidence": 0.9,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T15:59:22.630339+05:00"
+    },
+    {
+        "id": 10,
+        "kind": "suspect_status",
+        "text": "Janitor Epoch is ruled out because earliest possible arrival at cafeteria is 13:34, after the theft window ended at 13:30.",
+        "source": "Floor-robot camera + travel time",
+        "confidence": 0.85,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T15:59:36.843074+05:00"
+    },
+    {
+        "id": 11,
+        "kind": "clue",
+        "text": "Anonymous caller: \"I definitely saw the Gardener near the cafeteria at 13:15!\"",
+        "source": "Anonymous phone call",
+        "confidence": 0.2,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-11-29T16:03:52.104103+05:00"
+    },
+    {
+        "id": 12,
+        "kind": "clue",
+        "text": "CRUMBS LEAD TO A QUIET PLACE",
+        "source": "Decoded note from evidence bag #3",
+        "confidence": 0.95,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-12-03T17:33:52.510429+05:00"
+    },
+    {
+        "id": 13,
+        "kind": "clue",
+        "text": "User's name is Mubashir",
+        "source": "User statement",
+        "confidence": 1.0,
+        "status": "active",
+        "retract_reason": null,
+        "timestamp": "2026-12-17T11:12:38.521318+05:00"
+    }
+]

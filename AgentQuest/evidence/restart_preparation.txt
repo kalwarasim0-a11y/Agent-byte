@@ -1,0 +1,32 @@
+
+[TOOL CALLED] search_clue
+[TOOL RESULT] {'matches': [{'id': 'C1', 'text': 'Cafeteria CCTV froze at 13:00 and the tray was found missing at 13:30. The theft happened inside that 30-minute window.', 'source': 'Cafeteria CCTV', 'reliability': 'high'}]}
+
+[TOOL CALLED] check_alibi
+[TOOL RESULT] {'suspect': 'Prof. Pixel', 'place': 'Lecture Hall B', 'confirmed_from': '12:30', 'confirmed_until': '13:45', 'source': 'Class camera + QR attendance'}
+
+[TOOL CALLED] travel_time
+[TOOL RESULT] {'place': 'Lecture Hall B', 'destination': 'Cafeteria', 'minutes': 10}
+
+[TOOL CALLED] save_note
+[TOOL RESULT] {'message': 'Note saved successfully.', 'note': {'id': 3, 'kind': 'suspect_status', 'text': 'Prof. Pixel is ruled out as a suspect because earliest possible arrival at cafeteria is 13:55, after the theft window ended at 13:30.', 'source': 'Prof. Pixel alibi (Class camera + QR attendance), travel time (Lecture Hall B to Cafeteria 10 min), Cafeteria CCTV (13:00-13:30 window)', 'confidence': 0.9, 'status': 'active', 'retract_reason': None, 'timestamp': '2026-11-29T14:13:41.395762+05:00'}}
+
+[TOOL CALLED] check_alibi
+[TOOL RESULT] {'suspect': 'Chef Tensor', 'place': 'Kitchen', 'confirmed_from': '12:00', 'confirmed_until': '13:35', 'source': 'Steam-room camera'}
+
+[TOOL CALLED] travel_time
+[TOOL RESULT] {'place': 'Kitchen', 'destination': 'Cafeteria', 'minutes': 2}
+
+[TOOL CALLED] save_note
+[TOOL RESULT] {'message': 'Note saved successfully.', 'note': {'id': 4, 'kind': 'suspect_status', 'text': 'Chef Tensor is ruled out as a suspect because earliest possible arrival at cafeteria is 13:37, after the theft window ended at 13:30.', 'source': 'Chef Tensor alibi (Steam-room camera), travel time (Kitchen to Cafeteria 2 min), Cafeteria CCTV (13:00-13:30 window)', 'confidence': 0.85, 'status': 'active', 'retract_reason': None, 'timestamp': '2026-11-29T14:13:50.271897+05:00'}}
+
+[TOOL CALLED] check_alibi
+[TOOL RESULT] {'suspect': 'Gardener Gradient', 'place': 'Garden', 'confirmed_from': '12:00', 'confirmed_until': '13:28', 'source': 'Sprinkler controller log'}
+
+[TOOL CALLED] travel_time
+[TOOL RESULT] {'place': 'Garden', 'destination': 'Cafeteria', 'minutes': 5}
+
+[TOOL CALLED] save_note
+[TOOL RESULT] {'message': 'Note saved successfully.', 'note': {'id': 5, 'kind': 'suspect_status', 'text': 'Gardener Gradient is ruled out as a suspect because earliest possible arrival at cafeteria is 13:33, after the theft window ended at 13:30.', 'source': 'Gardener Gradient alibi (Sprinkler controller log), travel time (Garden to Cafeteria 5 min), Cafeteria CCTV (13:0-13:30 window)', 'confidence': 0.8, 'status': 'active', 'retract_reason': None, 'timestamp': '2026-11-29T14:14:24.948576+05:00'}}
+
+Agent Byte: Investigation stopped after maximum tool calls.

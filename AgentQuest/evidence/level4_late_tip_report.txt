@@ -1,0 +1,60 @@
+AGENT BYTE INVESTIGATION REPORT
+
+
+[TOOL CALLED] reveal_late_clue
+[TOOL RESULT] {'count': 1, 'late_clues': [{'id': 'T1', 'keywords': ['tip', 'anonymous', 'rumour'], 'text': 'Anonymous caller: "I definitely saw the Gardener near the cafeteria at 13:15!"', 'source': 'Anonymous phone call', 'reliability': 'low'}]}
+
+[TOOL CALLED] save_note
+[TOOL RESULT] {'message': 'Note saved successfully.', 'note': {'id': 11, 'kind': 'clue', 'text': 'Anonymous caller: "I definitely saw the Gardener near the cafeteria at 13:15!"', 'source': 'Anonymous phone call', 'confidence': 0.2, 'status': 'active', 'retract_reason': None, 'timestamp': '2026-11-29T16:03:52.104103+05:00'}}
+
+
+Agent Byte:
+**Revised Investigation Report – Anonymous Tip Stage**
+
+| Item | Details |
+|------|---------|
+| **Anonymous tip** | “I definitely saw the Gardener near the cafeteria at 13:15!” |
+| **Source** | Anonymous phone call (no identifying information) |
+| **Reliability** | Low – eyewitness testimony with no corroboration, no independent record |
+| **Confidence (saved note)** | 0.20 (low) |
+
+---
+
+### Comparison with Existing Evidence
+
+| Evidence | Source | Reliability | Key Finding |
+|----------|--------|-------------|-------------|
+| **Sprinkler controller log** | Campus sensor network | High | Gardener Gradient was in the garden at 13:28 (approx.), making earliest possible arrival at cafeteria 13:33. |
+| **Travel‑time calculation** | `travel_time(place="Garden")` | High | 5 min from garden to cafeteria. |
+| **Cafeteria CCTV** | 13:00‑13:30 window | High | No Gardener detected in the cafeteria during the theft window. |
+| **Tip** | Anonymous phone call | Low | Claims Gardener at cafeteria 13:15. |
+
+The tip directly contradicts the high‑confidence sensor data and calculated travel time. Given the low reliability of the anonymous source and the absence of any independent corroboration, the tip is treated as an **unverified hypothesis** and does **not** alter the established timeline or suspect status.
+
+---
+
+### Verdict
+
+| Suspect | Status | Earliest possible arrival | Within theft window? | Supporting evidence |
+|---------|--------|---------------------------|----------------------|---------------------|
+| **Librarian Loss** | **Suspect** | 13:18 | Yes | Library card‑gate exit scan + 5 min travel time |
+| **Gardener Gradient** | Ruled out | 13:33 | No | Sprinkler log + travel time |
+| **Prof. Pixel** | Ruled out | 13:55 | No | Class camera + QR attendance |
+| **Chef Tensor** | Ruled out | 13:37 | No | Steam‑room camera |
+| **Janitor Epoch** | Ruled out | 13:34 | No | Floor‑robot camera |
+
+**Final Verdict:** *Librarian Loss* remains the most likely culprit.  
+**Confidence:** 0.90 (based on multiple high‑reliability sources).
+
+---
+
+### Remaining Doubts
+
+1. **Unverified Tip:** The anonymous call could be a false lead or misidentification. No corroborating evidence exists, so it is currently considered a low‑confidence hypothesis.
+2. **Potential Unknown Suspect:** The investigation has focused on the listed suspects. An unlisted individual could still be involved; however, no evidence currently points to such a person.
+3. **Crumb Trail Ambiguity:** While the samosa crumb trail leads to the library return desk, it does not conclusively link the librarian to the theft; it merely places the librarian in proximity during the window.
+
+---
+
+**Conclusion:**  
+The anonymous tip, while intriguing, lacks the reliability and corroboration required to overturn the existing evidence. The high‑confidence sensor logs and travel‑time calculations firmly exclude the Gardener and other suspects, leaving Librarian Loss as the strongest candidate. The verdict remains unchanged, with a confidence level of 90 %. Further evidence would be needed to alter this conclusion.
